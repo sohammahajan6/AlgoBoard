@@ -1,0 +1,167 @@
+/**
+ * CodeEditor Styles - Clean & Minimal
+ */
+
+.editor {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--bg-primary);
+}
+
+.editor-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 12px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    height: 44px;
+}
+
+.bar-btn {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.bar-btn:hover {
+    background: var(--bg-primary);
+}
+
+.bar-btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+}
+
+.bar-btn.primary:hover {
+    background: var(--accent-hover);
+}
+
+/* Templates Dropdown */
+.tpl-wrap {
+    position: relative;
+}
+
+.tpl-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 4px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    z-index: 100;
+    min-width: 160px;
+}
+
+.tpl-menu button {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.tpl-menu button:last-child {
+    border-bottom: none;
+}
+
+.tpl-menu button:hover {
+    background: var(--bg-tertiary);
+}
+
+/* Editor Main */
+.editor-main {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    background: #0d0d14;
+}
+
+.line-nums {
+    padding: 14px 0;
+    background: var(--bg-primary);
+    border-right: 1px solid var(--border);
+    overflow-y: hidden;
+    user-select: none;
+    min-width: 40px;
+}
+
+.ln {
+    padding: 0 10px;
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    opacity: 0.4;
+    text-align: right;
+}
+
+.code-area {
+    flex: 1;
+    padding: 14px;
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    resize: none;
+    outline: none;
+    overflow-y: auto;
+    white-space: pre;
+    tab-size: 2;
+}
+
+.code-area::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.4;
+}
+
+/* Scrollbar */
+.code-area::-webkit-scrollbar,
+.tpl-menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.code-area::-webkit-scrollbar-track,
+.tpl-menu::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+.code-area::-webkit-scrollbar-thumb,
+.tpl-menu::-webkit-scrollbar-thumb {
+    background: var(--bg-tertiary);
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .line-nums {
+        min-width: 32px;
+    }
+
+    .ln {
+        font-size: 11px;
+        padding: 0 6px;
+    }
+
+    .code-area {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
