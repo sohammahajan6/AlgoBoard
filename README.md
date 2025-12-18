@@ -31,8 +31,8 @@ A powerful real-time collaborative whiteboard designed specifically for **Data S
 - **Line Numbers** - Easy reference for pair programming
 
 ### ⚡ Code Compiler (NEW!)
-- **Multi-Language Support** - Run code in 11 languages: Python, JavaScript, Java, C++, C, C#, Go, Rust, Ruby, PHP, TypeScript
-- **Judge0 Integration** - Dockerized code execution engine
+- **Multi-Language Support** - Run code in 11 languages: Python, JavaScript, Java, C++, C, C#, Go, Rust, Ruby, TypeScript
+- **Piston Integration** - Containerized code execution engine with Docker
 - **Real-time Execution** - All users see compilation and output instantly
 - **Input/Output** - Custom stdin, execution time, memory usage stats
 - **Professional UI** - Syntax highlighting, line numbers, error messages
@@ -50,19 +50,29 @@ A powerful real-time collaborative whiteboard designed specifically for **Data S
 - npm (comes with Node.js)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) (for code compiler)
 
-### 1. Start Judge0 Compiler (Optional but Recommended)
+### 1. Start Piston Code Execution Engine (Optional but Recommended)
 
-If you want to use the code compiler feature:
+If you want to use the code compiler feature, you'll need to install and run **Piston**, a containerized code execution engine that supports 11+ programming languages.
+
+**Important:** You must install Piston on your system before running the code compiler. Piston is a separate service that handles code compilation and execution.
 
 ```bash
-# From the root directory
+# From the root directory, start Piston using Docker Compose
 docker-compose up -d
 
-# Verify it's running
+# Verify Piston is running
 docker ps
+
+# You should see a container named 'piston' running on port 2000
 ```
 
-See [COMPILER_SETUP.md](COMPILER_SETUP.md) for detailed compiler setup instructions.
+**Note:** The application expects Piston to be running at `http://localhost:2000` by default. If you're running Piston on a different host/port, set the `PISTON_URL` environment variable in your `.env` file:
+
+```env
+PISTON_URL=http://your-piston-host:2000
+```
+
+If Piston is not running, the code compiler feature will be unavailable, but the whiteboard and other features will still work normally.
 
 ### 2. Start the Backend Server
 
