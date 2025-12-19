@@ -30,12 +30,12 @@ A powerful real-time collaborative whiteboard designed specifically for **Data S
 - **Algorithm Templates** - Built-in snippets for BFS, DFS, Binary Search, Two Pointers
 - **Line Numbers** - Easy reference for pair programming
 
-### ⚡ Code Compiler (NEW!)
+### ⚡ Code Compiler 
 - **Multi-Language Support** - Run code in 11 languages: Python, JavaScript, Java, C++, C, C#, Go, Rust, Ruby, TypeScript
 - **Piston Integration** - Containerized code execution engine with Docker
 - **Real-time Execution** - All users see compilation and output instantly
 - **Input/Output** - Custom stdin, execution time, memory usage stats
-- **Professional UI** - Syntax highlighting, line numbers, error messages
+- **Professional UI** -  line numbers, error messages
 - **Side-by-Side View** - Toggle between Whiteboard and Compiler seamlessly
 
 ### 🔗 Room-Based Sessions
@@ -50,7 +50,7 @@ A powerful real-time collaborative whiteboard designed specifically for **Data S
 - npm (comes with Node.js)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) (for code compiler)
 
-### 1. Start Piston Code Execution Engine (Optional but Recommended)
+### 1. Start Piston Code Execution Engine 
 
 If you want to use the code compiler feature, you'll need to install and run **Piston**, a containerized code execution engine that supports 11+ programming languages.
 
