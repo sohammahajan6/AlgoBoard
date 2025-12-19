@@ -41,7 +41,7 @@ A powerful real-time collaborative whiteboard designed specifically for **Data S
 ### 🔗 Room-Based Sessions
 - **Unique Room Links** - Create or join rooms via shareable URLs
 - **Real-time Sync** - All state synced instantly via Socket.IO
-- **No Database** - In-memory ephemeral sessions
+- **No Database** - All operations are done in memory.
 
 ## 🚀 Quick Start
 
